@@ -15,3 +15,5 @@ On this page, we discuss how to set up the development environment for a trusted
     - then write your application and `make run` in the build dir
 2. to be done ...
 
+For more information on trusted applications see [Trusted Applicaitons](https://github.com/nkxxll/optee-ta-key-retrieval/wiki/Trusted-Applications)
+
